@@ -24,9 +24,7 @@
 ###
 
 ## Physical AI education 
-<a href="https://github.com/user-attachments/assets/adb1e91d-097f-4a6c-93a8-1532faa623f0" target="_blank">
-  <img src="https://raw.githubusercontent.com/사용자명/저장소명/main/assets/thumb.png" width="480" alt="데모 영상 미리보기" />
-</a>
+<video src="https://github.com/user-attachments/assets/adb1e91d-097f-4a6c-93a8-1532faa623f0" width="480" controls autoplay loop muted></video>
 
 ## 
 # 📌 Smart Farm company web page ↓↓↓(Testing the homepage)
