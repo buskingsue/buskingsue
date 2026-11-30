@@ -24,7 +24,7 @@
 ###
 
 ## Physical AI education 
-https://github.com/user-attachments/assets/8d051a65-01c2-453e-ab09-335bdedf64da
+https://github.com/user-attachments/assets/adb1e91d-097f-4a6c-93a8-1532faa623f0
 
 
 ## 
