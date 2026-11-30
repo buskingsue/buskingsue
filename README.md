@@ -25,7 +25,7 @@
 
 ## Physical AI education 
 https://github.com/user-attachments/assets/8d051a65-01c2-453e-ab09-335bdedf64da
-<p align="left"><img width = "40%" src= "https://github.com/buskingsue/buskingsue/blob/main/turtlebot.gif"> 
+
 
 ## 
 # 📌 Smart Farm company web page ↓↓↓(Testing the homepage)
